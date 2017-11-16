@@ -1,7 +1,8 @@
 <div class="wikidoc">
 <p><a href="http://www.smrfoundation.org/donation-guidance-how-to-support-the-social-media-research-foundation/"><img src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=nodexl&DownloadId=1653604" alt="NodeXL Logo" width="361" height="203"><img src="http://download.codeplex.com/Download?ProjectName=nodexl&DownloadId=300641" alt="Donate to the Social Media Research Foundation's NodeXL Development Fund" style="margin-bottom:60px"></a></p>
 <hr>
-<p><img src="http://download.codeplex.com/Download?ProjectName=nodexl&DownloadId=310439" alt="Excel Window" style="margin-left:1em; float:right">NodeXL is the MSPaint of Networks.</p>
+<p><img src="http://download.codeplex.com/Download?ProjectName=nodexl&DownloadId=310439" alt="Excel Window" style="margin-left:1em; float:right"></p><br>
+NodeXL is the MSPaint of Networks.
 <p>NodeXL Basic is a free, open-source template for Microsoft&reg; Excel&reg; 2007, 2010, 2013 and 2016 that makes it easy to explore
 <a href="http://en.wikipedia.org/wiki/Graph_theory">network graphs</a>.&nbsp; With NodeXL, you can enter a network edge list in a worksheet, click a button and see your graph, all in the familiar environment of the Excel window.<br>
 <br>
