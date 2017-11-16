@@ -18,7 +18,7 @@ NodeXL Pro released on October 12,&nbsp;2015.</p>
 <p style="font-size:180%; margin-top:1em; margin-bottom:0.5em">What's New</p>
 <p>In the <a href="http://nodexl.codeplex.com/releases/view/117659">latest release</a>, you can create new edges based on content similarity.</p>
 <p>NodeXL will now automatically update itself when a new release becomes available.</p>
-<p>See the <a href="http://nodexl.codeplex.com/wikipage?title=CompleteReleaseHistory">
+<p>See the <a href="https://github.com/SMRFoundation/NodeXLBasic/wiki/Complete-NodeXL-Release-History">
 Complete NodeXL Release History</a> for details.</p>
 <p style="clear:both; font-size:180%; margin-top:2em; padding-left:30px">NodeXL Features<br>
 <a href="http://snap.stanford.edu/"><img src="http://snap.stanford.edu/images/snap_logo.png" alt="SNAP Logo" width="200" height="200"></a></p>
